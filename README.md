@@ -38,3 +38,8 @@ Waterfall Model
 
 ## Project Type
 University Semester Project
+## Application Screenshot
+
+### Dashboard
+
+![Employee Attendance System Dashboard](screenshots/dashboard.png)
